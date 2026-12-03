@@ -50,7 +50,7 @@ Sanitized Text
 
 Clone the repository:
 
-    git clone https://github.com/YOUR_USERNAME/AdabAI.git
+    git clone https://github.com/daniyalbadrlou/AdabAI.git
 
 Enter the project directory:
 
